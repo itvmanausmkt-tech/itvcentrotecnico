@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { defaultWhatsapp } from '@/lib/site';
@@ -34,7 +33,16 @@ export function Header() {
       }`}
     >
       <div className="container-max container-px flex h-20 items-center justify-between">
-        <Link href="/" className="relative flex items-center" aria-label="iTV Centro Técnico">
+        <a
+          href="#"
+          onClick={(e) => {
+            e.preventDefault();
+            setOpen(false);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          className="relative flex items-center"
+          aria-label="iTV Centro Técnico — voltar ao topo"
+        >
           <picture>
             <source
               type="image/avif"
@@ -54,7 +62,7 @@ export function Header() {
               className="h-12 w-auto sm:h-14"
             />
           </picture>
-        </Link>
+        </a>
 
         <nav className="hidden items-center gap-8 lg:flex">
           {nav.map((item) => (
