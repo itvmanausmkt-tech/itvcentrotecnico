@@ -5,15 +5,15 @@ import type { Brand } from '@/lib/brands';
 const faqs = [
   {
     q: 'Quanto tempo leva o conserto da minha TV?',
-    a: 'A maioria dos reparos fica pronta em até 48h após a aprovação do orçamento. Casos que dependem de peças específicas podem levar um pouco mais — sempre te avisamos com antecedência.',
+    a: 'O diagnóstico sai em até 48 horas úteis. O prazo do reparo depende do defeito e das peças, e é informado junto com o orçamento.',
   },
   {
-    q: 'A coleta em casa é mesmo gratuita?',
-    a: 'Sim. Buscamos sua TV em qualquer bairro de Manaus sem nenhum custo, e devolvemos no mesmo endereço quando o reparo estiver pronto.',
+    q: 'Vocês buscam e entregam a TV em casa?',
+    a: 'Busca e entrega: consulte disponibilidade. Chame no WhatsApp, diga o seu bairro e confirmamos as condições antes de combinar.',
   },
   {
     q: 'Como funciona a garantia?',
-    a: 'Todo serviço executado tem garantia de até 6 meses (180 dias). Se voltar a apresentar o mesmo defeito dentro do prazo, a gente resolve sem cobrar de novo.',
+    a: 'A garantia é de 6 meses nos serviços com troca de peças. Se voltar a apresentar o mesmo defeito dentro do prazo, a gente resolve sem cobrar de novo.',
   },
   {
     q: 'Vocês atendem qual marca de TV?',
@@ -25,11 +25,11 @@ const faqs = [
   },
   {
     q: 'Quais formas de pagamento vocês aceitam?',
-    a: 'Aceitamos PIX, dinheiro, cartões de débito e crédito (parcelamos em até 5x sem juros) e Crediário Bemol em até 12x.',
+    a: 'Aceitamos PIX, dinheiro, cartão de débito e cartão de crédito.',
   },
   {
     q: 'Vale a pena consertar minha TV ou é melhor comprar uma nova?',
-    a: 'A regra prática: se o reparo custar menos da metade de uma TV nova equivalente, vale muito a pena consertar. 70% dos defeitos são simples e baratos. A gente te ajuda a decidir com honestidade.',
+    a: 'A regra prática: se o reparo custar menos da metade de uma TV nova equivalente, vale muito a pena consertar. A gente te ajuda a decidir com honestidade.',
   },
   {
     q: 'Vocês instalam suporte de parede?',

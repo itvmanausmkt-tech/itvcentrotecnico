@@ -21,10 +21,10 @@ import { TclDepoimentos } from '@/components/tcl/TclDepoimentos';
 
 const title = 'Assistência Técnica de TV TCL em Manaus | Conserto de Smart TV TCL';
 const description =
-  'Conserto de TV TCL em Manaus: TV TCL não liga, tela preta, linhas na tela e falha de iluminação. Diagnóstico e reparo com coleta grátis em casa e garantia de até 6 meses.';
+  'Conserto de TV TCL em Manaus: TV TCL não liga, tela preta, linhas na tela e falha de iluminação. Diagnóstico em até 48 horas úteis. Garantia de 6 meses nos serviços com troca de peças.';
 
 export const metadata: Metadata = {
-  title: { absolute: `${title} · iTV Centro Técnico` },
+  title: { absolute: `${title} · ITV Centro Técnico` },
   description,
   keywords: [
     'conserto de tv tcl',

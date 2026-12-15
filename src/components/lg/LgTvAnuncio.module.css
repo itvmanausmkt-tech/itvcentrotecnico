@@ -1,5 +1,5 @@
 /*
- * Comercial da iTV na tela da TV LG (topo da página LG).
+ * Comercial da ITV na tela da TV LG (topo da página LG).
  * Ocupa a mesma área da tela medida em TvLg.module.css (.tela/.vidro).
  * Fundo: só a foto da tela (Encontro das Águas), sem camada por cima; o texto
  * lê bem pela sombra. Tamanhos em cqw (largura da tela da TV).
@@ -83,7 +83,8 @@
   display: flex;
   flex-direction: column;
   gap: 2.4cqh;
-  font-size: 3.8cqw;
+  font-size: 3.2cqw;
+  line-height: 1.25;
   font-weight: 700;
 }
 .selos li {
@@ -110,9 +111,10 @@
 .nota {
   margin-top: 4cqh;
   display: flex;
+  flex-wrap: wrap; /* estrelas em cima, texto embaixo */
   align-items: center;
   gap: 1.6cqw;
-  font-size: 3.6cqw;
+  font-size: 3.2cqw;
   font-weight: 700;
 }
 .estrelas {

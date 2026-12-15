@@ -5,12 +5,6 @@ import { site } from '@/lib/site';
 
 const testimonials = [
   {
-    name: 'Wendell S.',
-    text:
-      'Gostei muito do atendimento. Equipe treinada no atendimento da entrega em casa. Uma garantia de manutenção de 180 dias.',
-    rating: 5,
-  },
-  {
     name: 'Lucas M.',
     text:
       'Atendimento excelente, os profissionais atenciosos, o serviço de qualidade e a entrega foi rápida e com garantia.',
@@ -46,7 +40,7 @@ const testimonials = [
 const cores = ['#1e7f6c', '#7b4fa8', '#c2571a', '#2f6fb3', '#a8326e', '#5b7c1f'];
 
 const perfilGoogle = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  `iTV Centro Técnico ${site.address.street} ${site.address.city}`,
+  `ITV Centro Técnico ${site.address.street} ${site.address.city}`,
 )}`;
 
 function GoogleG({ className = '' }: { className?: string }) {
@@ -103,24 +97,24 @@ export function Testimonials() {
           <div className="lg:col-span-7">
             <span className="eyebrow mb-4">Depoimentos</span>
             <h2 className="h-display text-4xl text-cream sm:text-5xl">
-              1.500+ avaliações 5★ no Google.
+              Nota 4,9 com mais de 1.600 avaliações no Google.
               <br />
-              <span className="text-cream/60">Esses são alguns deles.</span>
+              <span className="text-cream/60">Estas são algumas delas.</span>
             </h2>
           </div>
           <a
             href={perfilGoogle}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Nota 5,0 de 5. Mais de 1.500 avaliações reais no Google. Abrir no Google Maps"
+            aria-label="Nota 4,9 de 5. Mais de 1.600 avaliações reais no Google. Abrir no Google Maps"
             className="flex items-center gap-5 rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-[1.375rem] transition-colors hover:border-[#fbbc04]/35 hover:bg-white/[0.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-500 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-950 lg:col-span-5"
           >
             <div className="font-display text-[3.25rem] font-bold leading-none tracking-[-0.03em] text-cream tabular-nums">
-              5,0
+              4,9
             </div>
             <div className="min-w-0 flex-1">
               <Estrelas n={5} className="h-[22px] w-[22px]" />
-              <div className="mt-1.5 text-balance text-sm text-cream/70">Mais de 1.500 avaliações reais no Google</div>
+              <div className="mt-1.5 text-balance text-sm text-cream/70">Mais de 1.600 avaliações reais no Google</div>
             </div>
             <GoogleG className="h-7 w-7 shrink-0 self-start" />
           </a>
@@ -135,8 +129,14 @@ export function Testimonials() {
           <div className="sm:col-span-2 lg:sticky lg:self-start lg:top-24 lg:col-span-1 lg:col-start-3 lg:row-span-3 lg:row-start-1">
             <StoreVisit />
           </div>
+          {/* com número ímpar de avaliações, a última ocupa as duas colunas */}
           {testimonials.slice(3).map((t, i) => (
-            <Avaliacao key={t.name} t={t} i={i + 3} />
+            <div
+              key={t.name}
+              className={testimonials.length % 2 === 1 && i + 4 === testimonials.length ? 'lg:col-span-2' : undefined}
+            >
+              <Avaliacao t={t} i={i + 3} />
+            </div>
           ))}
         </div>
       </div>

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Instagram, Facebook, MapPin, Phone } from 'lucide-react';
+import { Instagram, Facebook, MapPin } from 'lucide-react';
 import { site, whatsappTracked } from '@/lib/site';
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon';
 
@@ -20,7 +20,7 @@ export function Footer() {
               />
               <img
                 src="/logo/itv-horizontal-white-280w.webp"
-                alt="iTV Centro Técnico"
+                alt="ITV Centro Técnico"
                 width={280}
                 height={112}
                 loading="lazy"
@@ -29,7 +29,7 @@ export function Footer() {
               />
             </picture>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-cream/60">
-              Centro técnico especializado em TVs em Manaus. Mais de 5 anos consertando o
+              Centro técnico especializado em TVs. Desde 2017 em Manaus, consertando o
               que parece perdido — com garantia, transparência e atendimento humano.
             </p>
             <div className="mt-6 flex items-center gap-3">
@@ -87,12 +87,6 @@ export function Footer() {
                     (92) 99237-3523
                   </a>
                 </li>
-                <li>
-                  <a href={site.whatsappSecondary} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-cream">
-                    <Phone className="h-4 w-4" />
-                    (92) 99334-7933
-                  </a>
-                </li>
               </ul>
             </div>
             <div>
@@ -122,7 +116,7 @@ export function Footer() {
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-white/5 py-8 text-xs text-cream/65 sm:flex-row sm:items-center">
           <div>
-            © {new Date().getFullYear()} iTV Centro Técnico. Todos os direitos reservados.
+            © {new Date().getFullYear()} ITV Centro Técnico. Todos os direitos reservados.
           </div>
           <div>
             Feito com cuidado em Manaus · Engenheiro de Marketing por{' '}

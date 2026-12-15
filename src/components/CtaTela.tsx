@@ -41,7 +41,7 @@ export function CtaTela() {
             base="brand-mark"
             widths={[320, 640]}
             sizes="(min-width: 1024px) 440px, 320px"
-            alt="Marca iTV Centro Técnico"
+            alt="Marca ITV Centro Técnico"
             width={640}
             height={362}
             className="h-full w-full object-cover"

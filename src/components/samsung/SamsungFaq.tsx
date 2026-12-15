@@ -16,7 +16,7 @@ import { defaultWhatsapp } from '@/lib/site';
 import s from './SamsungFaq.module.css';
 
 // FAQ da página Samsung. Mesmas perguntas do Faq do site (sem "qual marca"), com a
-// regra real da coleta: buscar é grátis; se o orçamento não for aprovado ou faltar
+// regra da busca e entrega: consulte disponibilidade; se o orçamento não for aprovado ou faltar
 // peça, a devolução por rota tem taxa logística de R$ 70,00. O Faq da home não
 // foi alterado.
 // destaque (usado na página Samsung): cartão "Ainda com dúvida?" na
@@ -26,17 +26,17 @@ const faqs: { q: string; a: string; icon: LucideIcon }[] = [
   {
     icon: Clock,
     q: 'Quanto tempo leva o conserto da minha TV?',
-    a: 'A maioria dos reparos fica pronta em até 48h após a aprovação do orçamento. Casos que dependem de peças específicas podem levar um pouco mais — sempre te avisamos com antecedência.',
+    a: 'O diagnóstico sai em até 48 horas úteis. O prazo do reparo depende do defeito e das peças, e é informado junto com o orçamento.',
   },
   {
     icon: Truck,
-    q: 'A coleta em casa é gratuita?',
-    a: 'A coleta é grátis em qualquer bairro de Manaus, e com o reparo aprovado devolvemos a TV no mesmo endereço sem custo. Se você não aprovar o orçamento, ou se não for possível consertar por falta de peça, a devolução por rota tem taxa logística de R$ 70,00.',
+    q: 'Vocês buscam e entregam a TV em casa?',
+    a: 'Busca e entrega: consulte disponibilidade pelo WhatsApp. Se você não aprovar o orçamento, ou se não for possível consertar por falta de peça, a devolução por rota tem taxa logística de R$ 70,00.',
   },
   {
     icon: ShieldCheck,
     q: 'Como funciona a garantia?',
-    a: 'Todo serviço executado tem garantia de até 6 meses (180 dias). Se voltar a apresentar o mesmo defeito dentro do prazo, a gente resolve sem cobrar de novo.',
+    a: 'A garantia é de 6 meses nos serviços com troca de peças. Se voltar a apresentar o mesmo defeito dentro do prazo, a gente resolve sem cobrar de novo.',
   },
   {
     icon: Tag,
@@ -46,12 +46,12 @@ const faqs: { q: string; a: string; icon: LucideIcon }[] = [
   {
     icon: CreditCard,
     q: 'Quais formas de pagamento vocês aceitam?',
-    a: 'Aceitamos PIX, dinheiro, cartões de débito e crédito (parcelamos em até 5x sem juros) e Crediário Bemol em até 12x.',
+    a: 'Aceitamos PIX, dinheiro, cartão de débito e cartão de crédito.',
   },
   {
     icon: Scale,
     q: 'Vale a pena consertar minha TV ou é melhor comprar uma nova?',
-    a: 'A regra prática: se o reparo custar menos da metade de uma TV nova equivalente, vale muito a pena consertar. 70% dos defeitos são simples e baratos. A gente te ajuda a decidir com honestidade.',
+    a: 'A regra prática: se o reparo custar menos da metade de uma TV nova equivalente, vale muito a pena consertar. A gente te ajuda a decidir com honestidade.',
   },
   {
     icon: Wrench,
@@ -70,7 +70,7 @@ function CartaoDuvida({ className }: { className: string }) {
         base="samsung-tecnico-desmontando"
         widths={[480, 768]}
         sizes="(min-width: 1024px) 360px, 100vw"
-        alt="Técnico da iTV tirando os parafusos da tampa traseira de uma TV Samsung na bancada"
+        alt="Técnico da ITV tirando os parafusos da tampa traseira de uma TV Samsung na bancada"
         width={768}
         height={512}
         className="aspect-[4/3] w-full object-cover object-[30%_50%]"

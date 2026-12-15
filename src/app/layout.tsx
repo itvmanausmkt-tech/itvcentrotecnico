@@ -32,11 +32,11 @@ export const metadata: Metadata = {
     'conserto de TV Manaus',
     'reparo Smart TV Manaus',
     'troca de display TV',
-    'iTV Centro Técnico',
+    'ITV Centro Técnico',
     'conserto TV Samsung Manaus',
     'conserto TV LG Manaus',
   ],
-  authors: [{ name: 'iTV Centro Técnico' }],
+  authors: [{ name: 'ITV Centro Técnico' }],
   openGraph: {
     title: `${site.name} — Assistência Técnica de TVs em Manaus`,
     description: site.description,

@@ -1,17 +1,15 @@
 export const site = {
-  name: 'iTV Centro Técnico',
+  name: 'ITV Centro Técnico',
   city: 'Manaus',
   state: 'AM',
-  fullName: 'iTV Centro Técnico — Manaus',
+  fullName: 'ITV Centro Técnico — Manaus',
   tagline: 'Sua TV merece um centro técnico de verdade.',
   description:
-    'Assistência técnica especializada em TVs em Manaus. Coleta grátis em domicílio, garantia de até 6 meses e atendimento em até 48h. Mais de 1.500 avaliações 5★ no Google.',
+    'Assistência técnica especializada em TVs em Manaus. Diagnóstico em até 48 horas úteis. Garantia de 6 meses nos serviços com troca de peças. Nota 4,9 com mais de 1.600 avaliações no Google.',
   phones: {
     primary: '5592992373523',
-    secondary: '5592993347933',
   },
   whatsappPrimary: 'https://wa.me/5592992373523',
-  whatsappSecondary: 'https://wa.me/5592993347933',
   instagram: 'https://www.instagram.com/itvcentrotecnico/',
   facebook: 'https://www.facebook.com/itvmanausam/',
   email: 'contato@itvmanaus.com',
@@ -31,8 +29,8 @@ export const site = {
     saturday: 'Sábado · 08:00 às 13:00',
     sunday: 'Domingo · Fechado',
   },
-  reviewsCount: '1.500',
-  rating: 5.0,
+  reviewsCount: '1.600',
+  rating: 4.9,
 };
 
 /**

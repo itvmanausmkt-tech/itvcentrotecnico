@@ -12,7 +12,7 @@ export function TvSamsung() {
           base="samsung-sala"
           widths={[480, 768, 1168]}
           sizes="(min-width: 1024px) 600px, 100vw"
-          alt="TV Samsung ligada numa sala clara em Manaus mostrando um anúncio da iTV Centro Técnico"
+          alt="TV Samsung ligada numa sala clara em Manaus mostrando um anúncio da ITV Centro Técnico"
           width={1168}
           height={880}
           priority

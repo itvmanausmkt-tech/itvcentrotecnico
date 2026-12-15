@@ -81,7 +81,7 @@ export function StoreVisit() {
     <div className="flex flex-col overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01]">
       <div className="relative h-56 border-b border-white/10 bg-ink-900 sm:h-64 lg:h-[13.75rem]">
         <iframe
-          title="Mapa com a localização da iTV Centro Técnico"
+          title="Mapa com a localização da ITV Centro Técnico"
           src={site.address.mapsEmbed}
           className="absolute inset-0 h-full w-full"
           loading="lazy"
@@ -92,7 +92,7 @@ export function StoreVisit() {
 
       <div className="p-7 sm:p-8">
         <h3 className="text-balance font-display text-2xl font-semibold leading-tight text-cream sm:text-3xl lg:text-[1.625rem]">
-          Traga sua TV ou peça a coleta grátis.
+          Traga sua TV até a loja. Busca e entrega: consulte disponibilidade.
         </h3>
 
         <div className="mt-6 border-t border-white/[0.08]">

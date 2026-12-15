@@ -12,8 +12,8 @@ const steps = [
   {
     icon: Truck,
     label: '02',
-    title: 'Coleta grátis em casa',
-    desc: 'Buscamos a TV onde você estiver em Manaus, sem custo nenhum.',
+    title: 'Busca e entrega: consulte disponibilidade',
+    desc: 'Combinamos pelo WhatsApp a busca no seu endereço, ou você traz a TV na loja.',
   },
   {
     icon: ClipboardCheck,
@@ -24,7 +24,7 @@ const steps = [
   {
     icon: Tv,
     label: '04',
-    title: 'Reparo e entrega em 48h',
+    title: 'Reparo e entrega',
     desc: 'Conserto profissional com peças de qualidade. Devolvemos funcionando 100%.',
   },
 ];

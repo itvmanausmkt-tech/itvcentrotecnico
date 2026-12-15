@@ -59,8 +59,7 @@ export function SamsungProblems() {
             Sua TV Samsung está com algum desses problemas?
           </h2>
           <p className="mt-5 text-lg text-cream/70">
-            70% dos defeitos têm conserto simples e rápido. Antes de jogar fora, deixa
-            a iTV avaliar — orçamento sem compromisso.
+            Antes de jogar fora, deixa a ITV avaliar — orçamento sem compromisso.
           </p>
         </Reveal>
 

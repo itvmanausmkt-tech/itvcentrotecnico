@@ -41,7 +41,7 @@ export function SamsungCtaTela() {
             base="loja-fachada-real"
             widths={[640, 1024]}
             sizes="(min-width: 1024px) 480px, 90vw"
-            alt="Fachada da loja iTV Centro Técnico em Manaus"
+            alt="Fachada da loja ITV Centro Técnico em Manaus"
             width={1024}
             height={576}
             className={s.foto}

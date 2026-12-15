@@ -25,9 +25,9 @@ export function Hero({ brand }: { brand?: Brand }) {
             </h1>
 
             <p className="mt-7 max-w-xl text-balance text-lg leading-relaxed text-cream/70">
-              Reparo profissional de TVs{brand ? ` ${brand.marca}` : ''} em Manaus com coleta grátis em casa,
-              garantia de até 6 meses e diagnóstico em até 48h. Mais de{' '}
-              <strong className="text-cream">{site.reviewsCount}+ avaliações 5★</strong> no Google.
+              Reparo profissional de TVs{brand ? ` ${brand.marca}` : ''} em Manaus, com diagnóstico em
+              até 48 horas úteis e garantia de 6 meses nos serviços com troca de peças.{' '}
+              <strong className="text-cream">Nota 4,9 com mais de {site.reviewsCount} avaliações</strong> no Google.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -46,15 +46,15 @@ export function Hero({ brand }: { brand?: Brand }) {
               </a>
             </div>
 
-            <div className="mt-12 grid grid-cols-3 gap-3 sm:gap-6">
+            <div className="mt-12 grid gap-3 sm:grid-cols-3 sm:gap-6">
               {[
-                { icon: Truck, label: 'Coleta grátis em casa' },
-                { icon: ShieldCheck, label: 'Garantia até 6 meses' },
-                { icon: Clock, label: 'Pronto em até 48h' },
+                { icon: Truck, label: 'Busca e entrega: consulte disponibilidade' },
+                { icon: ShieldCheck, label: 'Garantia de 6 meses nos serviços com troca de peças' },
+                { icon: Clock, label: 'Diagnóstico em até 48 horas úteis' },
               ].map(({ icon: Icon, label }) => (
                 <div
                   key={label}
-                  className="flex flex-col items-start gap-2 rounded-xl border border-white/10 bg-white/[0.03] p-3 sm:flex-row sm:items-center sm:gap-3 sm:p-4"
+                  className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-3 sm:flex-col sm:items-start sm:p-4"
                 >
                   <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-forest-500/10 text-forest-500">
                     <Icon className="h-4 w-4" strokeWidth={2} />
@@ -76,7 +76,7 @@ export function Hero({ brand }: { brand?: Brand }) {
                 base={brand?.heroFoto ?? 'tecnico'}
                 widths={[480, 768, 1200]}
                 sizes="(min-width: 1024px) 480px, 100vw"
-                alt={brand?.heroFotoAlt ?? 'Técnico iTV Centro Técnico apresentando TV reparada'}
+                alt={brand?.heroFotoAlt ?? 'Técnico ITV Centro Técnico apresentando TV reparada'}
                 width={1200}
                 height={675}
                 priority
@@ -95,15 +95,9 @@ export function Hero({ brand }: { brand?: Brand }) {
                     ))}
                   </div>
                   <div className="text-xs leading-tight">
-                    <div className="font-semibold text-cream">5,0 no Google</div>
-                    <div className="text-cream/60">{site.reviewsCount}+ avaliações</div>
+                    <div className="font-semibold text-cream">4,9 no Google</div>
+                    <div className="text-cream/60">Mais de {site.reviewsCount} avaliações</div>
                   </div>
-                </div>
-                <div className="hidden text-right sm:block">
-                  <div className="text-[10px] uppercase tracking-widest text-forest-500">
-                    Mais bem avaliada
-                  </div>
-                  <div className="text-xs text-cream/70">de Manaus</div>
                 </div>
               </div>
             </div>
@@ -116,8 +110,8 @@ export function Hero({ brand }: { brand?: Brand }) {
                 <ShieldCheck className="h-5 w-5 text-forest-500" />
               </div>
               <div className="text-xs leading-tight">
-                <div className="font-semibold text-cream">Garantia real</div>
-                <div className="text-cream/60">Em todo serviço</div>
+                <div className="font-semibold text-cream">Garantia de 6 meses</div>
+                <div className="text-cream/60">Nos serviços com troca de peças</div>
               </div>
             </div>
           </div>

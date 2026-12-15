@@ -11,18 +11,18 @@ import { Reveal } from './ui/Reveal';
 const items = [
   {
     icon: Truck,
-    title: 'Coleta e entrega grátis',
-    desc: 'Em toda Manaus. Você não precisa carregar TV pra lugar nenhum.',
+    title: 'Busca e entrega: consulte disponibilidade',
+    desc: 'Chame no WhatsApp e confirme a busca no seu endereço.',
   },
   {
     icon: ShieldCheck,
-    title: 'Garantia de até 6 meses',
-    desc: 'Em todo serviço executado. Se voltar, a gente resolve.',
+    title: 'Garantia de 6 meses nos serviços com troca de peças',
+    desc: 'Se o mesmo defeito voltar dentro do prazo, a gente resolve.',
   },
   {
     icon: CreditCard,
-    title: 'Parcele em até 5x sem juros',
-    desc: 'Ou em até 12x via Crediário Bemol. Aprovação rápida.',
+    title: 'PIX, dinheiro ou cartão',
+    desc: 'Cartões de débito e crédito. Você escolhe como pagar.',
   },
   {
     icon: Sparkles,
@@ -31,8 +31,8 @@ const items = [
   },
   {
     icon: Star,
-    title: '1.500+ avaliações 5★',
-    desc: 'A assistência de TV mais bem avaliada de Manaus no Google.',
+    title: 'Nota 4,9 com mais de 1.600 avaliações no Google',
+    desc: 'Veja o que os clientes contam sobre o nosso atendimento.',
   },
   {
     icon: HeadphonesIcon,
@@ -46,7 +46,7 @@ export function Differentials() {
     <section className="section relative" id="diferenciais">
       <div className="container-max container-px">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow mb-4">Por que iTV</span>
+          <span className="eyebrow mb-4">Por que ITV</span>
           <h2 className="h-display text-4xl text-cream sm:text-5xl">
             O padrão de assistência técnica que Manaus precisava.
           </h2>

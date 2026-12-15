@@ -20,8 +20,8 @@ const steps = [
   },
   {
     icon: Truck,
-    title: 'Coleta grátis em casa',
-    desc: 'Buscamos a TV de graça onde você estiver em Manaus. Sem reparo aprovado, a devolução tem taxa de R$ 70.',
+    title: 'Busca e entrega: consulte disponibilidade',
+    desc: 'Combinamos pelo WhatsApp, ou você traz a TV na loja. Na busca por rota, sem reparo aprovado, a devolução tem taxa de R$ 70.',
   },
   {
     icon: ClipboardCheck,
@@ -30,7 +30,7 @@ const steps = [
   },
   {
     icon: Tv,
-    title: 'Reparo e entrega em 48h',
+    title: 'Reparo e entrega',
     desc: 'Conserto profissional com peças de qualidade. Devolvemos funcionando 100%.',
   },
 ];

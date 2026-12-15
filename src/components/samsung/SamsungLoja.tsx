@@ -18,7 +18,7 @@ export function SamsungLoja() {
             Um centro técnico que parece showroom.
           </h2>
           <p className="mt-5 text-balance text-lg text-cream/70">
-            Espaço moderno, organizado e pronto pra te receber. Conheça a iTV Centro
+            Espaço moderno, organizado e pronto pra te receber. Conheça a ITV Centro
             Técnico de pertinho.
           </p>
         </Reveal>

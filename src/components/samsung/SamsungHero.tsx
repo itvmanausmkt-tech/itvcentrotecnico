@@ -29,9 +29,9 @@ export function SamsungHero() {
             </h1>
 
             <p className="mt-7 max-w-xl text-balance text-lg leading-relaxed text-cream/70">
-              Sua TV Samsung não liga, está com tela preta ou com linhas na imagem? A iTV
-              Centro Técnico faz o diagnóstico e o conserto, com coleta grátis em casa e
-              garantia de até 6 meses.
+              Sua TV Samsung não liga, está com tela preta ou com linhas na imagem? A ITV
+              Centro Técnico faz o diagnóstico em até 48 horas úteis e o conserto, com
+              garantia de 6 meses nos serviços com troca de peças.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -52,18 +52,18 @@ export function SamsungHero() {
 
             <div className="mt-10 flex flex-wrap gap-2 sm:mt-12 sm:grid sm:grid-cols-3 sm:gap-6">
               {[
-                { icon: Truck, label: 'Coleta grátis em casa' },
-                { icon: ShieldCheck, label: 'Garantia até 6 meses' },
-                { icon: Clock, label: 'Pronto em até 48h' },
+                { icon: Truck, label: 'Busca e entrega: consulte disponibilidade' },
+                { icon: ShieldCheck, label: 'Garantia de 6 meses nos serviços com troca de peças' },
+                { icon: Clock, label: 'Diagnóstico em até 48 horas úteis' },
               ].map(({ icon: Icon, label }) => (
                 <div
                   key={label}
-                  className="flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] py-1.5 pl-1.5 pr-3.5 sm:gap-3 sm:rounded-xl sm:p-4"
+                  className="flex items-center gap-2 rounded-2xl border border-white/10 bg-white/[0.03] py-1.5 pl-1.5 pr-3.5 sm:flex-col sm:items-start sm:gap-3 sm:rounded-xl sm:p-4"
                 >
                   <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-forest-500/10 text-forest-500 sm:h-9 sm:w-9 sm:rounded-lg">
                     <Icon className="h-3.5 w-3.5 sm:h-4 sm:w-4" strokeWidth={2} />
                   </div>
-                  <span className="whitespace-nowrap text-[13px] leading-tight text-cream/85 sm:whitespace-normal sm:text-sm">
+                  <span className="text-[13px] leading-tight text-cream/85 sm:text-sm">
                     {label}
                   </span>
                 </div>
@@ -80,7 +80,7 @@ export function SamsungHero() {
             <div className={s.luz} aria-hidden="true" />
             <TvSamsung />
 
-            <div className="mx-auto mt-6 flex max-w-md items-center justify-between rounded-2xl border border-white/10 bg-ink-950/70 p-4 backdrop-blur-xl">
+            <div className="mx-auto mt-6 flex max-w-md items-center justify-center rounded-2xl border border-white/10 bg-ink-950/70 p-4 backdrop-blur-xl">
               <div className="flex items-center gap-2.5">
                 <div className="flex">
                   {Array.from({ length: 5 }).map((_, i) => (
@@ -88,15 +88,9 @@ export function SamsungHero() {
                   ))}
                 </div>
                 <div className="text-xs leading-tight">
-                  <div className="font-semibold text-cream">5,0 no Google</div>
-                  <div className="text-cream/60">{site.reviewsCount}+ avaliações</div>
+                  <div className="font-semibold text-cream">4,9 no Google</div>
+                  <div className="text-cream/60">Mais de {site.reviewsCount} avaliações</div>
                 </div>
-              </div>
-              <div className="text-right">
-                <div className="text-[10px] uppercase tracking-widest text-forest-500">
-                  Mais bem avaliada
-                </div>
-                <div className="text-xs text-cream/70">de Manaus</div>
               </div>
             </div>
           </div>

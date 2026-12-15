@@ -41,7 +41,7 @@ export function Header() {
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
           className="relative flex items-center"
-          aria-label="iTV Centro Técnico — voltar ao topo"
+          aria-label="ITV Centro Técnico — voltar ao topo"
         >
           <picture>
             <source
@@ -54,7 +54,7 @@ export function Header() {
             />
             <img
               src="/logo/itv-horizontal-white-280w.webp"
-              alt="iTV Centro Técnico"
+              alt="ITV Centro Técnico"
               width={280}
               height={112}
               fetchPriority="high"

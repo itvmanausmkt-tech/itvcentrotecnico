@@ -4,7 +4,7 @@ import { site, defaultWhatsapp } from '@/lib/site';
 import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon';
 import s from './LgTvAnuncio.module.css';
 
-// "Comercial" da iTV na tela da TV LG do topo. Entra quando a TV termina de
+// "Comercial" da ITV na tela da TV LG do topo. Entra quando a TV termina de
 // ligar e roda em loop, em 3 cenas: o problema, a solução e a prova (Google).
 // Em cada cena as frases chegam uma de cada vez (ordem dada por --i).
 // Só CSS (LgTvAnuncio.module.css). Com "reduzir movimento" fica parado na cena 3.
@@ -28,12 +28,12 @@ export function LgTvAnuncio() {
 
       <div className={`${s.cena} ${s.c2}`}>
         <p className={`${s.titulo} ${s.p}`} style={ordem(0)}>
-          A <strong>iTV</strong> conserta.
+          A <strong>ITV</strong> conserta.
         </p>
         <ul className={s.selos}>
-          <li className={s.p} style={ordem(1)}>Coleta grátis em casa</li>
-          <li className={s.p} style={ordem(2)}>Garantia até 6 meses</li>
-          <li className={s.p} style={ordem(3)}>Pronto em até 48h</li>
+          <li className={s.p} style={ordem(1)}>Busca e entrega: consulte disponibilidade</li>
+          <li className={s.p} style={ordem(2)}>Garantia de 6 meses nos serviços com troca de peças</li>
+          <li className={s.p} style={ordem(3)}>Diagnóstico em até 48 horas úteis</li>
         </ul>
       </div>
 
@@ -54,7 +54,7 @@ export function LgTvAnuncio() {
               <Star key={i} fill="currentColor" strokeWidth={0} />
             ))}
           </span>
-          {site.rating.toFixed(1).replace('.', ',')} no Google · {site.reviewsCount}+ avaliações
+          {site.rating.toFixed(1).replace('.', ',')} no Google · Mais de {site.reviewsCount} avaliações
         </p>
         <p className={`${s.aviso} ${s.p}`} style={ordem(2)}>Assistência técnica independente em Manaus</p>
       </div>
