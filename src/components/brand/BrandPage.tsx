@@ -67,11 +67,11 @@ export function BrandPage({ brand }: { brand: Brand }) {
                   <a href="#defeitos" className="btn-ghost text-base">Ver defeitos comuns</a>
                 </div>
 
-                <div className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+                <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-4">
                   {[
-                    { icon: Truck, label: 'Coleta grátis' },
-                    { icon: Clock, label: 'Pronto em 48h' },
-                    { icon: ShieldCheck, label: 'Garantia 6 meses' },
+                    { icon: Truck, label: 'Busca e entrega: consulte disponibilidade' },
+                    { icon: Clock, label: 'Diagnóstico em até 48 horas úteis' },
+                    { icon: ShieldCheck, label: 'Garantia de 6 meses nos serviços com troca de peças' },
                     { icon: Wrench, label: 'Peças de qualidade' },
                   ].map(({ icon: Icon, label }) => (
                     <div key={label} className="flex items-center gap-2.5 rounded-xl border border-white/10 bg-white/[0.03] p-3">
@@ -89,7 +89,7 @@ export function BrandPage({ brand }: { brand: Brand }) {
                     base="tecnico"
                     widths={[480, 768, 1200]}
                     sizes="(min-width: 1024px) 480px, 100vw"
-                    alt={`Técnico da iTV Centro Técnico consertando TV ${brand.marca} em Manaus`}
+                    alt={`Técnico da ITV Centro Técnico consertando TV ${brand.marca} em Manaus`}
                     width={1200}
                     height={675}
                     priority
@@ -105,8 +105,8 @@ export function BrandPage({ brand }: { brand: Brand }) {
                         ))}
                       </div>
                       <div className="text-xs leading-tight">
-                        <div className="font-semibold text-cream">5,0 no Google</div>
-                        <div className="text-cream/60">{site.reviewsCount}+ avaliações</div>
+                        <div className="font-semibold text-cream">4,9 no Google</div>
+                        <div className="text-cream/60">Mais de {site.reviewsCount} avaliações</div>
                       </div>
                     </div>
                   </div>
