@@ -79,6 +79,17 @@ export default function RootLayout({
           strategy="afterInteractive"
           src="https://gyrehub.com.br/pixel.js?id=9157932e-6db1-4cd2-aa90-49f7bf5ac625&link=tl1xch"
         />
+        {/* Destaque-se CRM — origem do lead. Captura sozinho todo link wa.me e
+            acrescenta um código [g...] ao fim da mensagem; número e texto abaixo
+            só valem para botão com data-whatsapp que não seja link do WhatsApp. */}
+        <Script
+          id="destaquese-crm"
+          strategy="afterInteractive"
+          src="https://api2.destaqueseagora.com.br/landing/clique.js"
+          data-chave="3ee282ec839e7b46d548a2a9b9084b93"
+          data-numero={site.phones.primary}
+          data-texto="Olá! Vim pelo site e quero um orçamento para minha TV."
+        />
       </body>
     </html>
   );
